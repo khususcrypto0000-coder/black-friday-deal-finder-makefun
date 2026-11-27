@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — Black Friday Deal Finder 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked by hand on Nov 27, 2026. Every deal shows its store, sale price, usual price, discount and check time.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand"><a href="#/">DealHawk</a></p>
+    <p class="tagline">Black Friday deal finder — real deals, checked by hand.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="filters" class="filters" aria-label="Search and filters">
+    <div class="filter-row">
+      <label class="field grow">
+        <span>Search deals</span>
+        <input id="search" type="search" placeholder="Try &quot;AirPods&quot;, &quot;LEGO&quot;, &quot;Dyson&quot;&hellip;" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Category</span>
+        <select id="cat"><option value="">All categories</option></select>
+      </label>
+      <label class="field">
+        <span>Store</span>
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label class="field">
+        <span>Min. discount</span>
+        <select id="min">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="discount">Biggest discount first</option>
+          <option value="price">Lowest price first</option>
+          <option value="saving">Biggest saving first</option>
+        </select>
+      </label>
+    </div>
+    <div class="filter-row sub">
+      <p id="count" class="count">24 of 24 deals</p>
+      <button id="clear" type="button" class="clear-btn">Clear filters</button>
+    </div>
+  </section>
+  <div id="app"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p id="checked-note">All prices checked 2026-11-27 07:08 UTC · Black Friday Week Nov 19-30, 2026</p>
+    <p>DealHawk is an independent deal finder. Prices change during the sale — always confirm the price at the store before you buy. Store names belong to their owners.</p>
+    <p><a href="#/">All deals</a> · <a href="#/deals?sort=discount">Biggest discounts</a> · <a href="#/deals?sort=price">Lowest prices</a></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
